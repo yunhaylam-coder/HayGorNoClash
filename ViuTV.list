@@ -1,34 +1,40 @@
 # NAME: ViuTV Merged
-# Description: Merged ViuTV ruleset (duplicates and trailing colons removed)
-# Total Rules: 30
+# Description: Merged ViuTV & Now TV ruleset (deduplicated, subconverter-compatible)
+# Total Rules: 29
 
+# App Process & User-Agent
 PROCESS-NAME,com.hktve.viutv
 PROCESS-NAME,com.viu.pad
 PROCESS-NAME,com.viu.phone
 PROCESS-NAME,com.vuclip.viu
 USER-AGENT,ViuTV*
-DOMAIN,api.viu.now.com
-DOMAIN,d1k2us671qcoau.cloudfront.net
-DOMAIN,d2anahhhmp1ffz.cloudfront.net
-DOMAIN,dfp6rglgjqszk.cloudfront.net
-DOMAIN-SUFFIX,bootstrapcdn.com
-DOMAIN-SUFFIX,bzib.nelreports.net
-DOMAIN-SUFFIX,cloudfront.net
+
+# ViuTV / Viu / Now TV / Now E Core Domains
+DOMAIN-SUFFIX,now.com
+DOMAIN-SUFFIX,now.com.hk
+DOMAIN-SUFFIX,now-tv.com
+DOMAIN-SUFFIX,nowe.com
+DOMAIN-SUFFIX,nowe.hk
+DOMAIN-SUFFIX,nowestatic.com
+DOMAIN-SUFFIX,viu.com
+DOMAIN-SUFFIX,viu.tv
+DOMAIN-SUFFIX,viuapi.io
+
+# Streaming CDN & AWS / Akamai Endpoints
 DOMAIN-SUFFIX,cognito-identity.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,d1k2us671qcoau.cloudfront.net
 DOMAIN-SUFFIX,d2anahhhmp1ffz.cloudfront.net
 DOMAIN-SUFFIX,dfp6rglgjqszk.cloudfront.net
-DOMAIN-SUFFIX,firebaseio.com
-DOMAIN-SUFFIX,firestore.googleapis.com
-DOMAIN-SUFFIX,fwp.nowe.com
+DOMAIN-SUFFIX,mobileanalytics.us-east-1.amazonaws.com
+DOMAIN-SUFFIX,nowtv100-i.akamaihd.net
+DOMAIN-SUFFIX,pccw-live-cdn-viutv.akamaized.net
+DOMAIN-SUFFIX,viutv96-i.akamaihd.net
+DOMAIN-SUFFIX,viutv99-i.akamaihd.net
+
+# Player & Third-party Dependencies
+DOMAIN-SUFFIX,bzib.nelreports.net
 DOMAIN-SUFFIX,jwpcdn.com
 DOMAIN-SUFFIX,jwplayer.com
-DOMAIN-SUFFIX,mobileanalytics.us-east-1.amazonaws.com
-DOMAIN-SUFFIX,nowe.com
-DOMAIN-SUFFIX,pccw-live-cdn-viutv.akamaized.net
 DOMAIN-SUFFIX,platform-lookaside.fbsbx.com
 DOMAIN-SUFFIX,s-usc1b-nss-2107.firebaseio.com
 DOMAIN-SUFFIX,sb.scorecardresearch.com
-DOMAIN-SUFFIX,viu.com
-DOMAIN-SUFFIX,viu.now.com
-DOMAIN-SUFFIX,viu.tv
