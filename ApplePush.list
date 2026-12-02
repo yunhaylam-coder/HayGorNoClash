@@ -4,7 +4,8 @@
 
 # Core APNs Domains
 DOMAIN-SUFFIX,push.apple.com
-DOMAIN-SUFFIX,push-apple.com.akadns.net
+DOMAIN-SUFFIX,push.apple.com.edgekey.net
+DOMAIN-KEYWORD,push-apple.com.akadns.net
 
 # Official Apple APNs IPv4 Ranges
 IP-CIDR,17.249.0.0/16,no-resolve
