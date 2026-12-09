@@ -1,0 +1,3 @@
+# NAME: Nintendo Switch Dedicated Routing
+# Description: Lock all external TCP/UDP P2P & signaling traffic from Switch (192.168.3.20) to a single dedicated exit to prevent NAT split
+SRC-IP-CIDR,192.168.3.20/32
